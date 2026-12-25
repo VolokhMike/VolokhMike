@@ -1,4 +1,4 @@
-# Hi, I'm Sonny 👋
+# Hi, I'm namee
 
 **Junior Python Backend Developer** · interested in IT security
 
