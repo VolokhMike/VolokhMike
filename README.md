@@ -40,4 +40,4 @@ Open to **remote junior Python** roles.
 
 ### Languages
 
-Ukrainian (native) · Russian (native) · Polish (fluent) · English (B1+) · German (B1+)
+Ukrainian (native) · Russian (native) · Polish (fluent) · English (B1+) · German (B2)
