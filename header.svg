@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" role="img" aria-label="Junior Python Backend Developer. APIs, authentication, databases. Looking for an Ausbildung as Fachinformatiker from 2027.">
+<style>
+.bg{fill:#f6f8fa;stroke:#d0d7de}.bar{stroke:#d0d7de}.dot{fill:#d0d7de}
+text{font:18px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#1f2328}
+.p{fill:#1a7f37}.c{fill:#59636e}.k{fill:#1a7f37;animation:b 1.2s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+@media(prefers-color-scheme:dark){.bg{fill:#0d1117;stroke:#30363d}.bar{stroke:#30363d}.dot{fill:#30363d}text{fill:#f0f6fc}.p{fill:#3fb950}.c{fill:#9198a1}.k{fill:#3fb950}}
+@media(prefers-reduced-motion:reduce){.k{animation:none}}
+</style>
+<rect class="bg" x=".5" y=".5" width="559" height="249" rx="10"/>
+<path class="bar" d="M0 36.5h560"/>
+<circle class="dot" cx="22" cy="18" r="6"/><circle class="dot" cx="42" cy="18" r="6"/><circle class="dot" cx="62" cy="18" r="6"/>
+<text x="28" y="72"><tspan class="p">$</tspan><tspan class="c"> whoami</tspan></text>
+<text x="28" y="98">Junior Python Backend Developer</text>
+<text x="28" y="136"><tspan class="p">$</tspan><tspan class="c"> cat focus.txt</tspan></text>
+<text x="28" y="162">APIs, authentication, databases</text>
+<text x="28" y="200"><tspan class="p">$</tspan><tspan class="c"> cat next.txt</tspan></text>
+<text x="28" y="226">Ausbildung als Fachinformatiker, Start 2027</text>
+<rect class="k" x="500" y="211" width="10" height="19"/>
+</svg>
