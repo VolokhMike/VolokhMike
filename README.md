@@ -9,15 +9,15 @@ I like building the things users don't see: APIs, authentication and databases.
 [![E-Mail](https://img.shields.io/badge/E--Mail-mikimv09%40gmail.com-1d4ed8?style=flat-square&logo=gmail&logoColor=white)](mailto:mikimv09@gmail.com)
 
 > 🇩🇪 **Ausbildung ab 2027 gesucht:** Fachinformatiker für Systemintegration oder Anwendungsentwicklung.
-> Ich habe mir Backend-Entwicklung selbst beigebracht, programmiere seit rund 2 Jahren in Python und spreche Deutsch auf B1+.
+> Ich habe mir Backend-Entwicklung selbst beigebracht, programmiere seit rund 2 Jahren in Python und spreche Deutsch auf B2.
 > Mitwirkung an Open-Source-Projekten von Telegram.
 
 ### Open source
 
-**[Contributor to Telegram's open-source projects](https://github.com/TelegramMessenger/Loom/commits?author=VolokhMike)** · 17 merged commits (December 2026)
+**[Contributor to Telegram's open-source projects](https://github.com/TelegramMessenger/Loom/commits?author=VolokhMike)** · 20+ merged commits since December 2026
 
 - **[Loom](https://github.com/TelegramMessenger/Loom)**, Telegram's UI engine: rendering performance and Linux/Windows support, e.g. drawing pictures with 56 to 82 % fewer instructions
-- **[Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)**: build tooling and internal refactoring
+- **[Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)**: the port to Linux and Windows, tests, build tooling
 
 ### Featured project
 
