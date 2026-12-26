@@ -37,8 +37,7 @@ I like building the things users don't see: APIs, authentication and databases.
 
 ### Currently
 
-- Open to **remote junior Python** roles
-- Learning **penetration testing** on Hack The Box (just getting started)
+Open to **remote junior Python** roles.
 
 ### Languages
 
