@@ -10,6 +10,14 @@ I like building the things users don't see: APIs, authentication and databases.
 
 > 🇩🇪 **Ausbildung ab 2027 gesucht:** Fachinformatiker für Systemintegration oder Anwendungsentwicklung.
 > Ich habe mir Backend-Entwicklung selbst beigebracht, programmiere seit rund 2 Jahren in Python und spreche Deutsch auf B1+.
+> Mitwirkung an Open-Source-Projekten von Telegram.
+
+### Open source
+
+**[Contributor to Telegram's open-source projects](https://github.com/TelegramMessenger/Loom/commits?author=VolokhMike)** · 17 merged commits (December 2026)
+
+- **[Loom](https://github.com/TelegramMessenger/Loom)**, Telegram's UI engine: rendering performance and Linux/Windows support, e.g. drawing pictures with 56 to 82 % fewer instructions
+- **[Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)**: build tooling and internal refactoring
 
 ### Featured project
 
