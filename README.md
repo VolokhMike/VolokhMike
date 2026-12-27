@@ -17,7 +17,7 @@ I like building the things users don't see: APIs, authentication and databases.
 **[Contributor to Telegram's open-source projects](https://github.com/TelegramMessenger/Loom/commits?author=VolokhMike)** · 20+ merged commits since December 2026
 
 - **[Loom](https://github.com/TelegramMessenger/Loom)**, Telegram's UI engine: rendering performance and Linux/Windows support, e.g. drawing pictures with 56 to 82 % fewer instructions
-- **[Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)**: the port to Linux and Windows, tests, build tooling
+- **[Telegram for macOS](https://github.com/TelegramMessenger/telegram-macos)**: the port to Linux and Windows, fixes for multiple accounts, music beat detection in Rust with the same results as in Swift
 
 ### Featured project
 
